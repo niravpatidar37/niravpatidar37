@@ -111,13 +111,13 @@ principle:   Clean abstractions > demos
 ## 🧰 Tech Stack
 
 <div align="center">
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="python" width="58" height="58" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/animated/python.svg" alt="python" width="58" height="58" />
   &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="aws" width="58" height="58" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/animated/aws.svg" alt="aws" width="58" height="58" />
   &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="docker" width="58" height="58" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/animated/docker.svg" alt="docker" width="58" height="58" />
   &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="react" width="58" height="58" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/animated/react.svg" alt="react" width="58" height="58" />
 </div>
 
 <br/>
@@ -126,52 +126,52 @@ principle:   Clean abstractions > demos
 <tr>
 <td align="right" width="170"><b>🧠 Languages & Core</b></td>
 <td>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=py&theme=dark&animate=true" width="48" height="48" alt="python" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=rust&theme=dark&animate=true" width="48" height="48" alt="rust" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=ts&theme=dark&animate=true" width="48" height="48" alt="typescript" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs&theme=dark&animate=true" width="48" height="48" alt="nodejs" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=bash&theme=dark&animate=true" width="48" height="48" alt="bash" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=git&theme=dark&animate=true" width="48" height="48" alt="git" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=linux&theme=dark&animate=true" width="48" height="48" alt="linux" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/python.svg" width="48" height="48" alt="python" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/rust.svg" width="48" height="48" alt="rust" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/typescript.svg" width="48" height="48" alt="typescript" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/nodejs.svg" width="48" height="48" alt="nodejs" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/bash.svg" width="48" height="48" alt="bash" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/git.svg" width="48" height="48" alt="git" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/linux.svg" width="48" height="48" alt="linux" />
 </td>
 </tr>
 <tr>
 <td align="right"><b>🤖 AI · LLMs</b></td>
 <td>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch&theme=dark&animate=true" width="48" height="48" alt="pytorch" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=huggingface&theme=dark&animate=true" width="48" height="48" alt="hugging face" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=langchain&theme=dark&animate=true" width="48" height="48" alt="langchain" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=claude&theme=dark&animate=true" width="48" height="48" alt="claude" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=ollama&theme=dark&animate=true" width="48" height="48" alt="ollama" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/pytorch.svg" width="48" height="48" alt="pytorch" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/huggingface.svg" width="48" height="48" alt="hugging face" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/langchain.svg" width="48" height="48" alt="langchain" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/claude.svg" width="48" height="48" alt="claude" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/ollama.svg" width="48" height="48" alt="ollama" />
 </td>
 </tr>
 <tr>
 <td align="right"><b>☁️ Cloud · Deploy</b></td>
 <td>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=aws&theme=dark&animate=true" width="48" height="48" alt="aws" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=gcp&theme=dark&animate=true" width="48" height="48" alt="gcp" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=azure&theme=dark&animate=true" width="48" height="48" alt="azure" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=docker&theme=dark&animate=true" width="48" height="48" alt="docker" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=githubactions&theme=dark&animate=true" width="48" height="48" alt="github actions" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi&theme=dark&animate=true" width="48" height="48" alt="fastapi" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=streamlit&theme=dark&animate=true" width="48" height="48" alt="streamlit" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/aws.svg" width="48" height="48" alt="aws" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/gcp.svg" width="48" height="48" alt="gcp" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/azure.svg" width="48" height="48" alt="azure" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/docker.svg" width="48" height="48" alt="docker" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/githubactions.svg" width="48" height="48" alt="github actions" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/fastapi.svg" width="48" height="48" alt="fastapi" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/streamlit.svg" width="48" height="48" alt="streamlit" />
 </td>
 </tr>
 <tr>
 <td align="right"><b>🗄️ Data · Retrieval</b></td>
 <td>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=postgres&theme=dark&animate=true" width="48" height="48" alt="postgres" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=redis&theme=dark&animate=true" width="48" height="48" alt="redis" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=neo4j&theme=dark&animate=true" width="48" height="48" alt="neo4j" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=qdrant&theme=dark&animate=true" width="48" height="48" alt="qdrant" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/postgresql.svg" width="48" height="48" alt="postgres" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/redis.svg" width="48" height="48" alt="redis" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/neo4j.svg" width="48" height="48" alt="neo4j" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/qdrant.svg" width="48" height="48" alt="qdrant" />
 </td>
 </tr>
 <tr>
 <td align="right"><b>🧩 Apps · Automation</b></td>
 <td>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=react&theme=dark&animate=true" width="48" height="48" alt="react" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=nestjs&theme=dark&animate=true" width="48" height="48" alt="nestjs" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=n8n&theme=dark&animate=true" width="48" height="48" alt="n8n" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/react.svg" width="48" height="48" alt="react" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/nestjs.svg" width="48" height="48" alt="nestjs" />
+  <img src="https://raw.githubusercontent.com/niravpatidar37/niravpatidar37/main/assets/icons/n8n.svg" width="48" height="48" alt="n8n" />
 </td>
 </tr>
 </table>
